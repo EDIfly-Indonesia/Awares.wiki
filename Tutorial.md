@@ -1,0 +1,1 @@
+Tutorial ini dimaksudkan untuk memperkenalkan anda pada aplikasi **ESI Awares**. Ini akan menunjukkan kepada anda bagaimana aplikasi **ESI Awares** membantu automasi pada penanganan kargo di _RA ( regulated agent )_ dengan cara langkah demi langkah.
