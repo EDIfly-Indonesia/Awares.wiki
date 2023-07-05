@@ -10,6 +10,21 @@
 >- Serta dapat melakukan komunikasi data dengan beberapa _stakeholder_ yang ada di area bandara seperti Airlines dan Dirkampen (Direktorat Keamanan 
  Penerbangan)
 
+## Fitur
+- Booking RA
+- Checklist Checker
+- Acceptance BTB
+- Acceptance CSD
+- Acceptance DO
+- Kasir
+- Rejected Item
+- Record Status Cargo
+- Dashboard Report
+- Report Tonnage
+- Report Invoice
+- Report Rejected
+- Send/Received data Airlines
+
 ## Keunggulan
 - Mempunyai server kargo yang dapat dikelola sendiri (_on premise_)
 - Menampilkan data timbangan secara _real time_ dan akurat
